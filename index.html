@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Les 7 Erreurs de Communication qui Tuent les Couples | Lidy Williams Coaching</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        :root { --gold: #D4AF37; --gold-light: #F4E4C1; --red: #E21D1B; --red-dark: #A01410; --black: #1a1a1a; --gray: #555; }
+        body { font-family: 'Montserrat', sans-serif; background: #fafafa; color: var(--black); line-height: 1.7; }
+        
+        header { background: linear-gradient(135deg, var(--red) 0%, var(--red-dark) 50%, #5A0B08 100%); padding: 25px 20px; text-align: center; }
+        .logo { max-width: 180px; background: white; padding: 10px 20px; border-radius: 10px; }
+        
+        .hero { background: linear-gradient(135deg, var(--red) 0%, var(--red-dark) 50%, #5A0B08 100%); color: white; padding: 50px 20px 70px; text-align: center; }
+        .hero h1 { font-family: 'Playfair Display', serif; font-size: 2.4em; margin-bottom: 20px; line-height: 1.3; }
+        .hero h1 span { color: var(--gold); }
+        .hero p { font-size: 1.1em; opacity: 0.95; max-width: 700px; margin: 0 auto; }
+        .hero .subtitle { font-size: 1.3em; margin-bottom: 15px; color: var(--gold); font-weight: 600; }
+        
+        .container { max-width: 900px; margin: 0 auto; padding: 50px 20px; }
+        
+        .intro-box { background: linear-gradient(135deg, var(--gold-light), #fff8e7); border-left: 5px solid var(--gold); padding: 30px; border-radius: 0 15px 15px 0; margin-bottom: 50px; }
+        .intro-box h2 { font-family: 'Playfair Display', serif; color: var(--red); margin-bottom: 15px; font-size: 1.5em; }
+        .intro-box p { font-size: 1.05em; margin-bottom: 10px; }
+        
+        .erreur { background: white; border-radius: 20px; box-shadow: 0 10px 40px rgba(0,0,0,0.1); margin-bottom: 40px; overflow: hidden; }
+        .erreur-header { background: linear-gradient(135deg, var(--red), var(--red-dark)); color: white; padding: 25px 30px; display: flex; align-items: center; gap: 20px; }
+        .erreur-number { background: var(--gold); color: var(--black); width: 50px; height: 50px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 1.4em; flex-shrink: 0; }
+        .erreur-title { font-family: 'Playfair Display', serif; font-size: 1.5em; }
+        
+        .erreur-content { padding: 30px; }
+        .erreur-description { font-size: 1.05em; margin-bottom: 25px; color: var(--gray); border-left: 3px solid var(--gold-light); padding-left: 20px; }
+        
+        .exemple-box { background: #fff5f5; border-radius: 12px; padding: 20px; margin-bottom: 20px; }
+        .exemple-box h4 { color: var(--red); margin-bottom: 12px; font-size: 0.95em; }
+        .exemple-box .mauvais { color: var(--red); font-style: italic; margin-bottom: 10px; padding: 10px; background: #ffe5e5; border-radius: 8px; }
+        .exemple-box .bon { color: #28a745; font-style: italic; padding: 10px; background: #e5ffe5; border-radius: 8px; }
+        .exemple-box .label { font-weight: 700; }
+        
+        .solution-box { background: linear-gradient(135deg, #f0fdf4, #dcfce7); border-radius: 12px; padding: 20px; border-left: 4px solid #28a745; }
+        .solution-box h4 { color: #28a745; margin-bottom: 12px; font-size: 0.95em; }
+        .solution-box ul { list-style: none; }
+        .solution-box li { padding: 8px 0; padding-left: 25px; position: relative; }
+        .solution-box li::before { content: "✓"; position: absolute; left: 0; color: #28a745; font-weight: 700; }
+        
+        .cta-section { background: linear-gradient(135deg, var(--black), #2a2a2a); border-radius: 20px; padding: 40px; text-align: center; color: white; margin-top: 50px; }
+        .cta-section h2 { font-family: 'Playfair Display', serif; font-size: 1.8em; margin-bottom: 15px; color: var(--gold); }
+        .cta-section p { font-size: 1.1em; margin-bottom: 25px; max-width: 600px; margin-left: auto; margin-right: auto; opacity: 0.9; }
+        .cta-section .price { font-size: 1.3em; margin-bottom: 20px; }
+        .cta-section .price .old { text-decoration: line-through; opacity: 0.6; margin-right: 10px; }
+        .cta-section .price .new { color: var(--gold); font-size: 1.8em; font-weight: 700; }
+        
+        .cta-button { display: inline-block; background: linear-gradient(135deg, var(--gold), #c9a030); color: var(--black); padding: 18px 40px; border-radius: 50px; text-decoration: none; font-weight: 700; font-size: 1.1em; transition: all 0.3s; box-shadow: 0 5px 20px rgba(212,175,55,0.4); }
+        .cta-button:hover { transform: translateY(-3px); box-shadow: 0 8px 30px rgba(212,175,55,0.6); }
+        .cta-button::before { content: "✨ "; }
+        
+        .garantie { margin-top: 15px; font-size: 0.9em; opacity: 0.8; }
+        .garantie::before { content: "🔒 "; }
+        
+        .resume-section { background: white; border-radius: 20px; box-shadow: 0 10px 40px rgba(0,0,0,0.1); padding: 40px; margin-top: 50px; }
+        .resume-section h2 { font-family: 'Playfair Display', serif; color: var(--red); text-align: center; margin-bottom: 30px; font-size: 1.8em; }
+        .resume-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 15px; }
+        .resume-item { background: var(--gold-light); padding: 20px; border-radius: 12px; }
+        .resume-item .num { color: var(--red); font-weight: 700; font-size: 1.2em; }
+        .resume-item .title { font-weight: 600; margin: 5px 0; }
+        .resume-item .fix { color: #28a745; font-size: 0.9em; }
+        
+        footer { background: var(--black); color: white; text-align: center; padding: 30px 20px; margin-top: 50px; }
+        footer a { color: var(--gold); text-decoration: none; }
+        
+        @media (max-width: 600px) {
+            .hero h1 { font-size: 1.8em; }
+            .erreur-header { flex-direction: column; text-align: center; gap: 15px; }
+            .erreur-title { font-size: 1.3em; }
+            .cta-section { padding: 30px 20px; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <img src="https://lidywilliams-coaching.com/wp-content/uploads/2024/01/logo-lidy-williams-coaching.png" alt="Lidy Williams Coaching" class="logo" onerror="this.style.display='none'">
+    </header>
+    
+    <section class="hero">
+        <p class="subtitle">🎁 TON GUIDE GRATUIT</p>
+        <h1>Les <span>7 Erreurs</span> de Communication<br>qui Tuent les Couples</h1>
+        <p>Découvre les pièges invisibles qui sabotent ta relation... et comment les éviter dès aujourd'hui.</p>
+    </section>
+    
+    <div class="container">
+        <div class="intro-box">
+            <h2>💔 Pourquoi ce guide ?</h2>
+            <p>Après avoir accompagné des centaines de couples, j'ai identifié <strong>7 erreurs récurrentes</strong> qui détruisent silencieusement même les relations les plus solides.</p>
+            <p>La bonne nouvelle ? Ces erreurs sont <strong>100% évitables</strong> une fois que tu les connais. Ce guide te donne les clés pour les reconnaître ET les corriger.</p>
+        </div>
+        
+        <!-- ERREUR 1 -->
+        <div class="erreur">
+            <div class="erreur-header">
+                <div class="erreur-number">1</div>
+                <div class="erreur-title">Le "Tu" accusateur</div>
+            </div>
+            <div class="erreur-content">
+                <p class="erreur-description">
+                    Commencer ses phrases par "Tu..." met immédiatement l'autre sur la défensive. C'est perçu comme une attaque, même si ce n'est pas ton intention. Le cerveau de ton·ta partenaire passe en mode "combat ou fuite" et n'écoute plus.
+                </p>
+                <div class="exemple-box">
+                    <h4>❌ Exemple concret</h4>
+                    <div class="mauvais"><span class="label">❌ À éviter :</span> "Tu ne m'écoutes jamais quand je te parle !"</div>
+                    <div class="bon"><span class="label">✅ À préférer :</span> "Je me sens ignoré·e quand j'ai l'impression de parler dans le vide. J'ai besoin de sentir que tu es présent·e."</div>
+                </div>
+                <div class="solution-box">
+                    <h4>✨ La solution</h4>
+                    <ul>
+                        <li>Commence par "Je ressens..." ou "J'ai besoin de..."</li>
+                        <li>Décris ton vécu sans accuser</li>
+                        <li>Exprime ton besoin plutôt que le défaut de l'autre</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        
+        <!-- ERREUR 2 -->
+        <div class="erreur">
+            <div class="erreur-header">
+                <div class="erreur-number">2</div>
+                <div class="erreur-title">Les généralisations ("Toujours" / "Jamais")</div>
+            </div>
+            <div class="erreur-content">
+                <p class="erreur-description">
+                    "Tu fais TOUJOURS ça", "Tu ne fais JAMAIS attention"... Ces mots absolus sont rarement vrais et provoquent une réaction défensive immédiate. Ton·ta partenaire va chercher LA fois où c'était différent au lieu d'entendre ton message.
+                </p>
+                <div class="exemple-box">
+                    <h4>❌ Exemple concret</h4>
+                    <div class="mauvais"><span class="label">❌ À éviter :</span> "Tu oublies TOUJOURS nos anniversaires !"</div>
+                    <div class="bon"><span class="label">✅ À préférer :</span> "Cette année, j'ai été déçu·e que notre anniversaire passe inaperçu. C'est important pour moi de célébrer ces moments ensemble."</div>
+                </div>
+                <div class="solution-box">
+                    <h4>✨ La solution</h4>
+                    <ul>
+                        <li>Parle d'une situation précise et récente</li>
+                        <li>Utilise "cette fois-ci", "récemment", "parfois"</li>
+                        <li>Reste factuel·le plutôt qu'émotionnel·le</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        
+        <!-- ERREUR 3 -->
+        <div class="erreur">
+            <div class="erreur-header">
+                <div class="erreur-number">3</div>
+                <div class="erreur-title">Le mépris et le sarcasme</div>
+            </div>
+            <div class="erreur-content">
+                <p class="erreur-description">
+                    Le mépris est le <strong>prédicteur #1 du divorce</strong> selon les recherches de John Gottman. Les yeux qui roulent, les soupirs exaspérés, les remarques sarcastiques... Ces micro-agressions détruisent l'estime et la connexion plus vite que n'importe quelle dispute.
+                </p>
+                <div class="exemple-box">
+                    <h4>❌ Exemple concret</h4>
+                    <div class="mauvais"><span class="label">❌ À éviter :</span> "Oh, BRAVO ! Encore une idée de génie..." (ton sarcastique, yeux qui roulent)</div>
+                    <div class="bon"><span class="label">✅ À préférer :</span> "Je ne suis pas convaincu·e par cette idée. Peux-tu m'expliquer ton raisonnement ?"</div>
+                </div>
+                <div class="solution-box">
+                    <h4>✨ La solution</h4>
+                    <ul>
+                        <li>Cultive le respect même dans le désaccord</li>
+                        <li>Rappelle-toi les qualités de ton·ta partenaire</li>
+                        <li>Si tu ressens du mépris, c'est un signal d'alarme à explorer</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        
+        <!-- ERREUR 4 -->
+        <div class="erreur">
+            <div class="erreur-header">
+                <div class="erreur-number">4</div>
+                <div class="erreur-title">Interrompre et ne pas écouter</div>
+            </div>
+            <div class="erreur-content">
+                <p class="erreur-description">
+                    Pendant que l'autre parle, tu prépares déjà ta réponse dans ta tête. Tu l'interromps pour te justifier ou pour "corriger" ce qu'il·elle dit. Résultat : personne ne se sent entendu·e, et la conversation tourne en boucle sans jamais avancer.
+                </p>
+                <div class="exemple-box">
+                    <h4>❌ Exemple concret</h4>
+                    <div class="mauvais"><span class="label">❌ À éviter :</span> "Oui mais attends, c'est pas ce qui s'est passé, laisse-moi t'expliquer..."</div>
+                    <div class="bon"><span class="label">✅ À préférer :</span> Écouter jusqu'au bout, puis : "Si je comprends bien, tu te sens... Est-ce que c'est ça ?"</div>
+                </div>
+                <div class="solution-box">
+                    <h4>✨ La solution</h4>
+                    <ul>
+                        <li>Pratique l'écoute active : reformule ce que tu as compris</li>
+                        <li>Attends 3 secondes avant de répondre</li>
+                        <li>Pose des questions pour vraiment comprendre</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        
+        <!-- ERREUR 5 -->
+        <div class="erreur">
+            <div class="erreur-header">
+                <div class="erreur-number">5</div>
+                <div class="erreur-title">Le stonewalling (mur de silence)</div>
+            </div>
+            <div class="erreur-content">
+                <p class="erreur-description">
+                    Se fermer complètement, refuser de parler, quitter la pièce sans un mot... Cette attitude de "mur" est souvent une réaction au débordement émotionnel, mais elle est vécue comme un abandon par l'autre. C'est l'une des erreurs les plus destructrices.
+                </p>
+                <div class="exemple-box">
+                    <h4>❌ Exemple concret</h4>
+                    <div class="mauvais"><span class="label">❌ À éviter :</span> Se lever et partir sans un mot, ignorer les messages, faire comme si l'autre n'existait pas.</div>
+                    <div class="bon"><span class="label">✅ À préférer :</span> "Je suis trop submergé·e pour continuer maintenant. J'ai besoin de 30 minutes pour me calmer, et je reviens pour qu'on en parle."</div>
+                </div>
+                <div class="solution-box">
+                    <h4>✨ La solution</h4>
+                    <ul>
+                        <li>Annonce ton besoin de pause avec un délai précis</li>
+                        <li>Rassure l'autre que tu reviendras</li>
+                        <li>Utilise ce temps pour te réguler, pas pour ruminer</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        
+        <!-- ERREUR 6 -->
+        <div class="erreur">
+            <div class="erreur-header">
+                <div class="erreur-number">6</div>
+                <div class="erreur-title">Ressortir le passé</div>
+            </div>
+            <div class="erreur-content">
+                <p class="erreur-description">
+                    "Et l'année dernière, tu avais fait pareil !", "C'est comme cette fois où..."... Ressortir les vieilles histoires empêche toute résolution. Le problème actuel se noie dans une avalanche de reproches accumulés, et plus rien ne peut se régler.
+                </p>
+                <div class="exemple-box">
+                    <h4>❌ Exemple concret</h4>
+                    <div class="mauvais"><span class="label">❌ À éviter :</span> "C'est exactement comme à Noël 2019, et comme le jour où tu as oublié ma mère, et comme..."</div>
+                    <div class="bon"><span class="label">✅ À préférer :</span> Rester sur le sujet actuel : "Parlons de ce qui vient de se passer. Qu'est-ce qu'on peut faire différemment ?"</div>
+                </div>
+                <div class="solution-box">
+                    <h4>✨ La solution</h4>
+                    <ul>
+                        <li>Un sujet = une conversation</li>
+                        <li>Si le passé revient souvent, c'est qu'il n'est pas digéré → à traiter séparément</li>
+                        <li>Concentre-toi sur les solutions, pas sur les fautes</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        
+        <!-- ERREUR 7 -->
+        <div class="erreur">
+            <div class="erreur-header">
+                <div class="erreur-number">7</div>
+                <div class="erreur-title">Vouloir avoir raison à tout prix</div>
+            </div>
+            <div class="erreur-content">
+                <p class="erreur-description">
+                    Dans un couple, ce n'est pas un tribunal. Chercher à "gagner" la dispute, c'est perdre la connexion. Quand tu as raison mais que ton·ta partenaire se sent écrasé·e, vous avez tous les deux perdu.
+                </p>
+                <div class="exemple-box">
+                    <h4>❌ Exemple concret</h4>
+                    <div class="mauvais"><span class="label">❌ À éviter :</span> "J'ai vérifié dans mes messages, TU VOIS, j'avais raison ! Tu t'es trompé·e !"</div>
+                    <div class="bon"><span class="label">✅ À préférer :</span> "On a visiblement deux versions différentes. L'important, c'est comment on avance ensemble."</div>
+                </div>
+                <div class="solution-box">
+                    <h4>✨ La solution</h4>
+                    <ul>
+                        <li>Demande-toi : "Est-ce que je veux avoir raison ou être heureux·se ?"</li>
+                        <li>Cherche le compromis plutôt que la victoire</li>
+                        <li>Reconnais que deux vérités peuvent coexister</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        
+        <!-- RÉSUMÉ -->
+        <div class="resume-section">
+            <h2>📋 Résumé : Les 7 Erreurs à Éviter</h2>
+            <div class="resume-grid">
+                <div class="resume-item">
+                    <div class="num">#1</div>
+                    <div class="title">Le "Tu" accusateur</div>
+                    <div class="fix">→ Commence par "Je ressens..."</div>
+                </div>
+                <div class="resume-item">
+                    <div class="num">#2</div>
+                    <div class="title">Toujours / Jamais</div>
+                    <div class="fix">→ Parle d'une situation précise</div>
+                </div>
+                <div class="resume-item">
+                    <div class="num">#3</div>
+                    <div class="title">Le mépris / sarcasme</div>
+                    <div class="fix">→ Cultive le respect</div>
+                </div>
+                <div class="resume-item">
+                    <div class="num">#4</div>
+                    <div class="title">Ne pas écouter</div>
+                    <div class="fix">→ Pratique l'écoute active</div>
+                </div>
+                <div class="resume-item">
+                    <div class="num">#5</div>
+                    <div class="title">Le mur de silence</div>
+                    <div class="fix">→ Annonce ta pause avec un délai</div>
+                </div>
+                <div class="resume-item">
+                    <div class="num">#6</div>
+                    <div class="title">Ressortir le passé</div>
+                    <div class="fix">→ Un sujet = une conversation</div>
+                </div>
+                <div class="resume-item">
+                    <div class="num">#7</div>
+                    <div class="title">Vouloir avoir raison</div>
+                    <div class="fix">→ Cherche la connexion, pas la victoire</div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- CTA -->
+        <div class="cta-section">
+            <h2>🚀 Tu veux aller plus loin ?</h2>
+            <p>Ce guide t'a donné les bases. Ma formation <strong>"Communication Authentique"</strong> t'apprend les techniques CNV, les 5 niveaux d'écoute, la gestion des conflits et bien plus encore.</p>
+            <div class="price">
+                <span class="old">197€</span>
+                <span class="new">79€</span>
+            </div>
+            <a href="https://page-vente-communication.netlify.app/" class="cta-button">JE DÉCOUVRE LA FORMATION</a>
+            <p class="garantie">Garantie 14 jours satisfait·e ou remboursé·e</p>
+        </div>
+    </div>
+    
+    <footer>
+        <p>© 2025 <a href="https://lidywilliams-coaching.com">Lidy Williams Coaching</a> — Pour tous les modèles de couple</p>
+    </footer>
+</body>
+</html>
